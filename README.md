@@ -13,7 +13,7 @@
 
 - 🤝 I’m looking for help with [Job profile](will-be-updated-soon)
 
-- 👨‍💻 All of my projects are available at [http://sakshinichal.netlify.app/](http://sakshinichal.netlify.app/)
+- 👨‍💻 All of my projects are available at [Personal Portfolio Website](http://sakshinichal.netlify.app/)
 
 - 💬 Ask me about **React**
 
