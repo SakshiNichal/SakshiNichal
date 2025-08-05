@@ -19,10 +19,7 @@
 
 - 📫 How to reach me **sakshinichal9840@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1KEFQGRmlvKOb46kf474AAsKhVsHleJWw/view?usp=sharing](https://drive.google.com/file/d/1KEFQGRmlvKOb46kf474AAsKhVsHleJWw/view?usp=sharing)
-
-- ⚡ Fun fact **I can guess lies**
-
+- 📄 Know about my experiences [Resume Link](https://drive.google.com/file/d/1J2GB7Yfcya0w7LTgS1qNOi4PNPxD13Oq/view?usp=drive_link)
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 </p>
